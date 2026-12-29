@@ -1,0 +1,69 @@
+Dim Part As Object
+
+Sub main()
+    Set Part = Application.SldWorks.ActiveDoc
+    Part.Extension.SelectByID2 "Front Plane", "PLANE", 0, 0, 0, False, 0, Nothing, 0
+    Part.SketchManager.InsertSketch True
+    Part.SketchManager.AddToDB = True
+
+    Ln -15, 0, 215, 0                 ' XY line
+    ' Top view
+    Ln 0, -30, 12.5, -51.65
+    Ln 12.5, -51.65, 47.14, -31.65
+    Ln 47.14, -31.65, 34.64, -10
+    Ln 34.64, -10, 0, -30
+    ' Projectors
+    Cn 0, -30, 0, 0
+    Cn 12.5, -51.65, 12.5, 0
+    Cn 47.14, -31.65, 47.14, 0
+    Cn 34.64, -10, 34.64, 0
+    ' Front view
+    Ln 0, 0, 0, 12.7
+    Ln 12.5, 0, 12.5, 23.2
+    Ln 47.14, 0, 47.14, 52.3
+    Cn 34.64, 0, 34.64, 41.8          ' hidden edge
+    Cn 0, 12.7, 0, 65
+    Cn 12.5, 23.2, 12.5, 65
+    Cn 34.64, 41.8, 34.64, 65
+    Cn 47.14, 52.3, 47.14, 65
+    Cn 0, 65, 47.14, 65
+    Cn 23.57, -5, 23.57, 72           ' axis
+    Ln 0, 12.7, 47.14, 52.3           ' cut line 40 deg
+    ' Development
+    Ln 72, 0, 72, 12.7
+    Ln 97, 0, 97, 23.2
+    Ln 137, 0, 137, 52.3
+    Ln 162, 0, 162, 41.8
+    Ln 202, 0, 202, 12.7
+    Ln 72, 12.7, 97, 23.2
+    Ln 97, 23.2, 137, 52.3
+    Ln 137, 52.3, 162, 41.8
+    Ln 162, 41.8, 202, 12.7
+
+    Part.SketchManager.AddToDB = False
+    Part.SketchManager.InsertSketch True
+    Part.ClearSelection2 True
+
+    Tx "X", -20, 2: Tx "Y", 217, 2: Tx "VP", -14, 6: Tx "HP", -14, -3
+    Tx "a", -4, -29: Tx "b", 11, -53: Tx "c", 49, -30: Tx "d", 34, -6
+    Tx "a'", -4, -2: Tx "b'", 9, -2: Tx "c'", 48, -2: Tx "d'", 31, -2
+    Tx "1'", -5, 16: Tx "2'", 8, 27: Tx "3'", 49, 56: Tx "4'", 31, 47
+    Tx "A", 71, -3: Tx "B", 96, -3: Tx "C", 136, -3: Tx "D", 161, -3: Tx "A", 201, -3
+    Tx "1", 69, 16: Tx "2", 95, 28: Tx "3", 136, 58: Tx "4", 163, 47: Tx "1", 204, 16
+    Part.ViewZoomtofit2
+End Sub
+
+Sub Ln(x1, y1, x2, y2)
+    Part.SketchManager.CreateLine x1 / 1000, y1 / 1000, 0, x2 / 1000, y2 / 1000, 0
+End Sub
+
+Sub Cn(x1, y1, x2, y2)
+    Part.SketchManager.CreateCenterLine x1 / 1000, y1 / 1000, 0, x2 / 1000, y2 / 1000, 0
+End Sub
+
+Sub Tx(s, x, y)
+    Dim n As Object
+    Set n = Part.InsertNote(s)
+    If Not n Is Nothing Then n.GetAnnotation.SetPosition2 x / 1000, y / 1000, 0
+    Part.ClearSelection2 True
+End Sub

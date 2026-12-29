@@ -489,7 +489,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461404.3867708333
+2461404.420520833
   9
 $TDUCREATE
  40
@@ -497,7 +497,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461404.3867708333
+2461404.420520833
   9
 $TDUUPDATE
  40
@@ -549,7 +549,7 @@ $SPLINESEGS
   9
 $HANDSEED
   5
-A3
+B0
   9
 $SURFTAB1
  70
@@ -929,11 +929,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{3DF97D62-5C3C-40F1-8445-AEDA370E27C3}
+{6203DC03-EDEF-4444-8EC1-8497B82D6A77}
   9
 $VERSIONGUID
   2
-{BB6A5961-0677-40E3-A711-65ECB87049C1}
+{DEAEB607-E4F7-48E0-A1E5-A428423BB6D8}
   9
 $EXTNAMES
 290
@@ -3181,7 +3181,7 @@ ACAD
   0
 APPID
   5
-A0
+AD
 330
 3
 100
@@ -3195,7 +3195,7 @@ HATCHBACKGROUNDCOLOR
   0
 APPID
   5
-A1
+AE
 330
 3
 100
@@ -5481,23 +5481,23 @@ LINE
 100
 AcDbEntity
   8
-VISIBLE
+CONSTRUCTION
 100
 AcDbLine
  10
-70.0
+-48.0
  20
 0.0
  30
 0.0
  11
-132.83185307179588
+48.0
  21
 0.0
  31
 0.0
   0
-LINE
+TEXT
   5
 96
 330
@@ -5505,6 +5505,390 @@ LINE
 100
 AcDbEntity
   8
+TEXT
+100
+AcDbText
+ 10
+-53.0
+ 20
+-1.5
+ 30
+0.0
+ 40
+3.0
+  1
+X
+ 11
+-53.0
+ 21
+-1.5
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+97
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+50.0
+ 20
+-1.5
+ 30
+0.0
+ 40
+3.0
+  1
+Y
+ 11
+50.0
+ 21
+-1.5
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+98
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+-48.0
+ 20
+2.0
+ 30
+0.0
+ 40
+3.0
+  1
+VP
+ 11
+-48.0
+ 21
+2.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+99
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+-48.0
+ 20
+-5.0
+ 30
+0.0
+ 40
+3.0
+  1
+HP
+ 11
+-48.0
+ 21
+-5.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+9A
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+-9.0
+ 20
+1.0
+ 30
+0.0
+ 40
+2.5
+  1
+a'
+ 11
+-9.0
+ 21
+1.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+9B
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+11.0
+ 20
+1.0
+ 30
+0.0
+ 40
+2.5
+  1
+b'
+ 11
+11.0
+ 21
+1.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+9C
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+-9.0
+ 20
+41.0
+ 30
+0.0
+ 40
+2.5
+  1
+c'
+ 11
+-9.0
+ 21
+41.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+9D
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+11.0
+ 20
+41.0
+ 30
+0.0
+ 40
+2.5
+  1
+d'
+ 11
+11.0
+ 21
+41.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+9E
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+-39.0
+ 20
+101.0
+ 30
+0.0
+ 40
+2.5
+  1
+e'
+ 11
+-39.0
+ 21
+101.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+9F
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+41.0
+ 20
+101.0
+ 30
+0.0
+ 40
+2.5
+  1
+f'
+ 11
+41.0
+ 21
+101.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+A0
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+-20.0
+ 20
+108.0
+ 30
+0.0
+ 40
+3.0
+  1
+FRONT VIEW
+ 11
+-20.0
+ 21
+108.0
+ 31
+0.0
+100
+AcDbText
+  0
+TEXT
+  5
+A1
+330
+17
+100
+AcDbEntity
+  8
+TEXT
+100
+AcDbText
+ 10
+70.0
+ 20
+108.0
+ 30
+0.0
+ 40
+3.0
+  1
+DEVELOPMENT
+ 11
+70.0
+ 21
+108.0
+ 31
+0.0
+100
+AcDbText
+  0
+LINE
+  5
+A2
+330
+17
+100
+AcDbEntity
+  8
+VISIBLE
+100
+AcDbLine
+ 10
+70.0
+ 20
+0.0
+ 30
+0.0
+ 11
+132.83185307179588
+ 21
+0.0
+ 31
+0.0
+  0
+LINE
+  5
+A3
+330
+17
+100
+AcDbEntity
+  8
 VISIBLE
 100
 AcDbLine
@@ -5523,7 +5907,7 @@ AcDbLine
   0
 LINE
   5
-97
+A4
 330
 17
 100
@@ -5547,7 +5931,7 @@ AcDbLine
   0
 LINE
   5
-98
+A5
 330
 17
 100
@@ -5571,7 +5955,7 @@ AcDbLine
   0
 TEXT
   5
-99
+A6
 330
 17
 100
@@ -5601,7 +5985,7 @@ AcDbText
   0
 ARC
   5
-9A
+A7
 330
 17
 100
@@ -5627,7 +6011,7 @@ AcDbArc
   0
 ARC
   5
-9B
+A8
 330
 17
 100
@@ -5653,7 +6037,7 @@ AcDbArc
   0
 LINE
   5
-9C
+A9
 330
 17
 100
@@ -5677,7 +6061,7 @@ AcDbLine
   0
 LINE
   5
-9D
+AA
 330
 17
 100
@@ -5701,7 +6085,7 @@ AcDbLine
   0
 TEXT
   5
-9E
+AB
 330
 17
 100
@@ -5731,7 +6115,7 @@ AcDbText
   0
 TEXT
   5
-9F
+AC
 330
 17
 100
@@ -6849,7 +7233,7 @@ CREATED_BY_EZDXF
   3
 WRITTEN_BY_EZDXF
 350
-A2
+AF
   0
 DICTIONARYVAR
   5
@@ -6861,7 +7245,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-29T03:46:57.200158+00:00
+1.4.5 @ 2026-12-29T04:35:33.851938+00:00
   0
 VISUALSTYLE
   5
@@ -7565,7 +7949,7 @@ X-Ray
   0
 DICTIONARYVAR
   5
-A2
+AF
 330
 2D
 100
@@ -7573,7 +7957,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-29T03:46:57.203199+00:00
+1.4.5 @ 2026-12-29T04:35:33.859828+00:00
   0
 ENDSEC
   0
